@@ -4,16 +4,16 @@
         <title>Wyvern Chat Updates</title>
         <language>en</language>
         <item>
-            <title>Version 88.0</title>
-            <pubDate>Sat, 05 Dec 2026 00:05:51 -0600</pubDate>
-            <sparkle:version>88000</sparkle:version>
-            <sparkle:shortVersionString>88.0</sparkle:shortVersionString>
+            <title>Version 89.0</title>
+            <pubDate>Sat, 19 Dec 2026 18:36:09 -0600</pubDate>
+            <sparkle:version>89000</sparkle:version>
+            <sparkle:shortVersionString>89.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/warshanks/wyvern-chat-releases/releases/download/v88.0/WyvernChat-88.0-macOS.dmg"
-                length="68935841"
+                url="https://github.com/warshanks/wyvern-chat-releases/releases/download/v89.0/WyvernChat-89.0-macOS.dmg"
+                length="69108609"
                 type="application/octet-stream"
-                sparkle:edSignature="Pngyn26Ilrng0/rMgSH81mV9tnXJ1NknuXAb9WVMmt9aJtB+1qcI3dDU5nQH4HwefpHrlES9/+Mzym/WoPedDw==" />
+                sparkle:edSignature="1RqQiKxR2aqkfwMpD/FhKc16SSZxVcUl4nJ2ggnnP4ZykcvhEAvtaaHnXXM7/iTlS/8XBZZA63SOoBFC1gb4AA==" />
         </item>
     </channel>
 </rss>
